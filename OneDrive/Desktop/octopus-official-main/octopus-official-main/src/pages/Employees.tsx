@@ -666,7 +666,7 @@ const Employees = () => {
     if (!currentEmployee) return
 
     try {
-      const res = await fetch(`http://localhost:5000/api/employees/${currentEmployee.id}`, {
+      const res = await fetch(`http://localhost:5000/api/employees/68d3c388804d540e638256fd`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(updatedData)
